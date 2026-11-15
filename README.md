@@ -35,3 +35,7 @@ JWT_SECRET=<generate-a-long-random-secret>
 1. Rotate any exposed credentials and remove tracked environment/generated files, including their sensitive Git history where required.
 2. Document booking, payment, QR validation, cancellation/refund, and real-time update flows.
 3. Add database setup/migrations, environment templates, authorization tests, and end-to-end booking verification.
+
+## Detailed project documentation
+
+See the [**Project Handbook**](docs/PROJECT_HANDBOOK.md) for this repository's intended users, actual source scope, features, architecture, local setup, known limitations, security constraints, qualification requirements and prioritized future work. Source documentation is not proof of live production completeness.
